@@ -169,7 +169,7 @@ $ catkin_make
 - Download and update code with the following 3 step approach:
 ```
 $ wstool init . # creates an empty .rosinstall file
-$ wstool merge https://github.com/birlrobotics/birl_baxter/blob/master/birl_baxter.rosinstall
+$ wstool merge https://raw.githubusercontent.com/birlrobotics/birl_baxter/master/birl_baxter.rosinstall
 $ wstool update # will call git pull on all relevant repo's.
 ```
 
