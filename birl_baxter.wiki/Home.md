@@ -161,6 +161,7 @@ export GAZEBO_MODEL_PATH=[...]/models:$GAZEBO_MODEL_PATH  # append new path to e
 ```
 $ cd ~/ros/indigo/baxter_ws/src
 $ mkdir birl_baxter
+$ cd birl_baxter
 ```
 - The birlBaxter_* repositories like the baxter repo is also composed of many repo's. Our repos contain in-house code used with Baxter: tools, sensors, controllers, heuristics,etc. 
 - Download and update code with the following 3 step approach:
