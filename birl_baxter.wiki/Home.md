@@ -19,18 +19,19 @@ We recommend placing all workspaces in a folder called ~/ros/yourdistro, such as
 You will also need git (sudo apt-get install git) to clone the repos. After you have cloned them, you will need to run catkin_make from the top of your workspace (i.e. ./baxter_ws) and you will need to source your workspace. 
 
 (1) RBX Workspace (code from the book ROS-By-Example)
-- Create a workspace for the rbx code as shown below,
+- Set the rbx code in catkin_ws as shown below,
 - git clone two repositories for rbx1 and rbx2, and
 - catkin_make from the top of the workspace
 ````
-cd ~/ros/indigo
-mkdir -p rbx_ws/src
+cd ~/ros/indigo/catkin_ws
+(if not created then, mkdir -p catkin_ws/src)
+source /opt/ros/indigo/setup.bash
 git clone https://github.com/pirobot/rbx1.git 
 git clone https://github.com/pirobot/rbx2.git 
 cd ..
 catkin_make
 ````
-- Finally, after doing catkin_make, place the newly created ~/ros/indigo/rbx_ws/devel/setup.bash file inside .bashrc
+- Finally, after doing catkin_make, place the newly created ~/ros/indigo/catkin_ws/devel/setup.bash file inside .bashrc
 ````
 cd ~
 emacs .bashrc
@@ -43,18 +44,15 @@ source ~/.bashrc
 ````
 
 (2) Catkin Simple (program for making code simpler than catkin_make)
-- Create a workspace for the caktin_simple code as shown below,
+- Place caktin_simple in your catkin_ws as shown below,
 - git clone the repository
 - catkin_make
 ````
-cd ~/ros/indigo
-mkdir -p catkin_ws/src
+cd ~/ros/indigo/catkin_ws/src
 git clone https://github.com/catkin/catkin_simple 
 cd ..
 catkin_make
-````
-- Finally, after doing catkin_make, place the newly created ~/ros/indigo/catkin_ws/devel/setup.bash file inside .bashrc
-````
+
 cd ~
 emacs .bashrc
 source ~/ros/indigo/catkin_ws/devel/setup.bash
@@ -75,11 +73,12 @@ or find it in the birl_baxter/tools folder.
 sh birl-prereq.sh
 
 ## Create the Baxter Workspace
-- We recommend to create a baxter workspace in which to place all REthinkRobotics code. If you are starting from scratch do the following:
+- We recommend to create a baxter workspace in which to place all baxter related code (rethink robotics code and our code). If you are starting from scratch do the following:
 ```
 $ cd
 $ mkdir -p ros/indigo/baxter_ws/src
 $ cd ros/indigo/baxter_ws
+$ source ~/ros/indigo/catkin_ws/devel/setup.bash (this is to overlay the workspace)
 $ catkin_make
 ```
 
@@ -158,12 +157,10 @@ export GAZEBO_MODEL_PATH=[...]/models:$GAZEBO_MODEL_PATH  # append new path to e
 ````
 
 ## birlBaxter_* Repositories
-- For the birl_baxter repo we will create a new workspace as well:
+- For the birl_baxter repo, create a folder called birl_baxter inside the ~/ros/indigo/baxter_ws/src folder:
 ```
-$ cd
-$ mkdir -p ros/indigo/birl_baxter_ws/src
-$ cd ros/indigo/baxter_ws
-$ catkin_make
+$ cd ~/ros/indigo/baxter_ws/src
+$ mkdir birl_baxter
 ```
 - The birlBaxter_* repositories like the baxter repo is also composed of many repo's. Our repos contain in-house code used with Baxter: tools, sensors, controllers, heuristics,etc. 
 - Download and update code with the following 3 step approach:
@@ -172,6 +169,18 @@ $ wstool init . # creates an empty .rosinstall file
 $ wstool merge https://raw.githubusercontent.com/birlrobotics/birl_baxter/master/birl_baxter.rosinstall
 $ wstool update # will call git pull on all relevant repo's.
 ```
+
+Now we need to remake this workspace:
+````
+$ cd ~/ros/indigo/baxter_ws/
+$ catkin_make
+````
+
+You can now resource the .bashrc file which is overlayed with the catkin_ws to access your ROS packages
+```
+$ cd
+source .bashrc
+````
 
 ### Errors
 - You may get errors in a few of the demos. Some typical errors are as follows:
