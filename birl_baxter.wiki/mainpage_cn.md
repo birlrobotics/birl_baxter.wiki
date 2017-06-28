@@ -1,17 +1,14 @@
 [\<< 返回首页](http://www.github.com/birlrobotics/birl_baxter/wiki/Home)
 
 [EN](http://www.github.com/birlrobotics/birl_baxter/wiki/mainpage_en) | 中文
-#Baxter 示例 - 主页
-***
+# Baxter 示例 - 主页
 ***
 
-
-#####导航列表
+### 导航列表
 1. [Face Tracking Demo](http://www.github.com/sysurobotics/sysu_baxter/wiki/face_follower_en)
 2. [Kinect Based Arm Tracking](https://github.com/sysurobotics/sysu_baxter/wiki/kinect_based_arm_tracking_en)
 3. [Greet Demo: Baxter Face, Speech Recognition, Face Tracking, and Greet motion](http://www.github.com/sysurobotics/sysu_baxter/wiki/greet_demo_en)
 4. [End-Effector Teleoperation Control](https://github.com/sysurobotics/sysu_baxter/wiki/end_effector_teleoperation_control_en)
 5. [Visual Servoing Demo](https://github.com/sysurobotics/sysu_baxter/wiki/Visual_Servoing_Demo_en)
 6. [The Illusion of a Thinking Machine (Not in Simulation)](https://github.com/sysurobotics/sysu_baxter/wiki/the_illusion_of_a_thinking_machine_en)
-7. Baxter Pick and Learn
-8. [Collaborative Manipulation](https://github.com/sysurobotics/sysu_baxter/wiki/Collaborative_Manipulation_en) 
+7. [Collaborative Manipulation](https://github.com/sysurobotics/sysu_baxter/wiki/Collaborative_Manipulation_en) 
