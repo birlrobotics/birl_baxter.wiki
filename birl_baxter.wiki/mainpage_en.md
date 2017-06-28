@@ -2,10 +2,10 @@
 
 EN | [中文](http://www.github.com/birlrobotics/birl_baxter/wiki/mainpage_cn)
 
-#Baxter Demos - Mainpage
+# Baxter Demos - Mainpage
 ---
 
-####Navigation List
+### Navigation List
 
 0. [Face Tracking Demo](http://www.github.com/birlrobotics/birl_baxter/wiki/face_follower_en)
 1. [Integrating Kinect and Baxter](https://github.com/birlrobotics/birl_baxter/wiki/face_follower_en/wiki/Integrating_Kinect_and_Baxter_and_testing_on_MoveIT)
