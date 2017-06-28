@@ -14,8 +14,4 @@ EN | [中文](http://www.github.com/birlrobotics/birl_baxter/wiki/mainpage_cn)
 4. [End-Effector Teleoperation Control](https://github.com/birlrobotics/birl_baxter/wiki/face_follower_en/wiki/end_effector_teleoperation_control_en)
 5. [Visual Servoing Demo](https://github.com/birlrobotics/birl_baxter/wiki/face_follower_en/wiki/Visual_Servoing_Demo_en)
 6. [The Illusion of a Thinking Machine (Not in Simulation)](https://github.com/birlrobotics/birl_baxter/wiki/face_follower_en/wiki/the_illusion_of_a_thinking_machine_en)
-7. Baxter Pick and Learn
-8. Hybrid Position and Force Controller 
-9. [Collaborative Manipulation](https://github.com/birlrobotics/birl_baxter/wiki/face_follower_en/wiki/Collaborative_Manipulation_en) 
-10. Deep Learning and Grasping
-11. MoveIt Pick and Place
+7. [Collaborative Manipulation](https://github.com/birlrobotics/birl_baxter/wiki/face_follower_en/wiki/Collaborative_Manipulation_en) 
