@@ -34,7 +34,7 @@ comming soon....
 
 * * *
 要了解更多细节或找出解决方法，请参阅下面的[** FAQ **]（＃FAQ）部分。
-或者你可以参考（[在ubuntu14.4.05上构建Deep_6DOF_Tracking的依赖环境]（https://github.com/Myzhencai/deeptracking/wiki/ALL-DETAILS-OF-deeptracking-project））
+或者你可以参考你需要做的就是按照指令([在ubuntu14.4.05上构建Deep_6DOF_Tracking的依赖环境](https://github.com/Myzhencai/deeptracking/wiki/ALL-DETAILS-OF-deeptracking-project.))
 
 
 <a name="user-content-Structure"></a>
