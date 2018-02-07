@@ -72,7 +72,7 @@ comming soon....
 
 # 文件配置
 代码仓安装
-git clone https://github.com/lvsn/deeptracking.git  不赘述
+git clone https://github.com/lvsn/deeptracking.git (或者你也可以clone作者的github：https://github.com/Myzhencai/deeptracking.git) 不赘述
 在所有的环境都装好后
 sudo python3 setup.py install 
 
