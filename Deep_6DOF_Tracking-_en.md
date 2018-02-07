@@ -1,7 +1,7 @@
 <a name="Top"></a>
 [\<< 返回主页](http://www.github.com/birlrobotics/birl_baxter/wiki/mainpage_cn)
 
-English| [CN](https://github.com/birlrobotics/birl_baxter/wiki/Deep_6DOF_Tracking-_cn)
+English|[中文](https://github.com/birlrobotics/birl_baxter/wiki/Deep_6DOF_Tracking-_cn)
 
 
 ## Contents
