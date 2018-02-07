@@ -43,8 +43,8 @@ comming soon....
 
 * * *
 
-# Data augmentation
-D数据增广：
+# 数据增广：
+
 为了还原更真实的场景，作者对获得的训练数据做了数据增广，具体过程是随机的为训练好的数据提供背景和相应的3维物体的遮挡
 由于作者并没有提供相应数据，读者需要自行下载。
 
@@ -68,6 +68,7 @@ D数据增广：
 
 
 至此，数据增广的所需数据就介绍完成。
+
 # 文件配置
 代码仓安装
 git clone https://github.com/lvsn/deeptracking.git  不赘述
@@ -184,7 +185,7 @@ class PlyParser:
 
 至此所有需要运行项目的操作基本介绍完成。
 
-#项目概览
+# 项目概览
 
 执行过程
     根据作者的论文描述和ppt展示，我们需要分别用generate_synthetic_data.py，generate_real_data.py
