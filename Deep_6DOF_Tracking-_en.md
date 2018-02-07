@@ -10,7 +10,7 @@ English | [中文](https://github.com/birlrobotics/birl_baxter/wiki/Deep_6DOF_Tr
 3.  [Quickstart](#Quickstart)
 4.  [Structure](#Structure)
 5.  [FAQ](#FAQ)
-
+6.  [PPT](#ppt)
 
 
 <a name="user-content-Summary"></a>
@@ -323,7 +323,11 @@ At this point all the code is introduced, the main environment is too difficult 
 
 For more issues , please just raise a issue so that we will share the solution(there are so many issue can not just list here.)
 
+<a name="user-content-PPT"></a>
+### [<span class="octicon octicon-link"></span>](#ppt)PPT
+***
 
+Please contact the author.
 
 
 My original, declined reproduced, if necessary, contact the author: Myzhencai@hotmail.com
