@@ -13,7 +13,18 @@
 <a name="user-content-Summary"></a>
 ### [<span class="octicon octicon-link"></span>](#summary)Summary
 ***
-We present a temporal 6-DOF tracking method which leverages deep learning to achieve state-of-the-art performance on challenging datasets of real world capture. Our method is both more accurate, and more robust to occlusions than the existing best performing approaches while maintaining real-time performance. To assess its efficacy, we evaluate our approach on several challenging RGBD sequences of real objects in a variety of conditions. Notably, we systematically evaluate robustness to occlusions through a series of sequences where the object to be tracked is increasingly occluded. Finally, our approach is purely data-driven and does not require any hand-designed features: robust tracking is automatically learned from data.(coming from : http://vision.gel.ulaval.ca/%7Ejflalonde/projects/deepTracking/index.html)
+   We present a temporal 6-DOF tracking method which leverages deep learning to achieve state-of-the-art performance on challenging datasets of real world capture. Our method is both more accurate, and more robust to occlusions than the existing best performing approaches while maintaining real-time performance. To assess its efficacy, we evaluate our approach on several challenging RGBD sequences of real objects in a variety of conditions. Notably, we systematically evaluate robustness to occlusions through a series of sequences where the object to be tracked is increasingly occluded. Finally, our approach is purely data-driven and does not require any hand-designed features: robust tracking is automatically learned from data.(coming from : http://vision.gel.ulaval.ca/%7Ejflalonde/projects/deepTracking/index.html)This job is just based on this project.
+NOTE: This project need GPU cuda and some special software by the way python3 as default.So far this node has been tested on ROS Indigo powered by Ubuntu 14.04 only.Any issues please contact us.
+
+What you need to do is just as per the instruction : ([Intalltion Deep 6-DOF Tracking Dependences in Ubuntu](https://github.com/Myzhencai/deeptracking/wiki/ALL-DETAILS-OF-deeptracking-project.))
+
+
+##### [<span class="octicon octicon-link"></span>](#files-location)Files Location:
+
+<a name="user-content-Video"></a>
+
+### [<span class="octicon octicon-link"></span>](#video)Video
+comming soon....
 
 
 
