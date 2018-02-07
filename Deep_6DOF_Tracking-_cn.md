@@ -1,7 +1,7 @@
 <a name="Top"></a>
 [\<< 返回主页](http://www.github.com/birlrobotics/birl_baxter/wiki/mainpage_cn)
 
-[EN](https://github.com/birlrobotics/birl_baxter/wiki/OpenPose_en)  | 中文
+[EN](https://github.com/birlrobotics/birl_baxter/wiki/Deep_6DOF_Tracking-_en)  | 中文
 
 ## Contents
 1.  [概要](#Summary)
