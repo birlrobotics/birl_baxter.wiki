@@ -77,9 +77,11 @@ sudo python3 setup.py install
 
 
 代码运行模式
+
 由于作者在创建项目时候导入参数主要借由json文件所以代码运行时候一般都是python  xxxx.py -c xxxx.json
 
 1)json文件的设置
+
 首先查找相关文件位置结合作者提示如上图查找到相应的文件链接位置即可。
 
 ![](https://github.com/Myzhencai/deeptracking/blob/develop/k4sAVf.png)
@@ -87,6 +89,7 @@ sudo python3 setup.py install
 ![](https://github.com/Myzhencai/deeptracking/blob/develop/tBdtx8.png)
 
 2)替换plyparser
+
 由于作者并没有提供ply解析文件的代码，所以读者需要将找到相应路径下的plyparser.py 文件，然后替换成：
 ![](https://github.com/Myzhencai/deeptracking/blob/develop/6dWviT.png)
 
