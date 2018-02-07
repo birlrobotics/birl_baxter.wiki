@@ -328,7 +328,7 @@ Please refer to my questions on the code in the project on the issue of the code
 
 <a name="user-content-FAQ"></a>
 
-### [<span class="octicon octicon-link"></span>](#faq)PPT
+### [<span class="octicon octicon-link"></span>](#PPT)PPT
 
 * * *
 
