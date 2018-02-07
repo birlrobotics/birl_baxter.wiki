@@ -24,149 +24,25 @@ What you need to do is just as per the instruction : ([Intalltion Deep 6-DOF Tra
 <a name="user-content-Video"></a>
 
 ### [<span class="octicon octicon-link"></span>](#video)Video
+
+* * *
 comming soon....
 
 
+<a name="user-content-Quickstart"></a>
 
+### [<span class="octicon octicon-link"></span>](#quickstart)Quickstart
 
-# Dependences_installation
+* * *
+To read more detail or find the solutions to some problems, please refer to [**FAQ**](#FAQ) part below.
+Or you can just refer this : ([Intalltion Deep 6-DOF Tracking Dependences in Ubuntu](https://github.com/Myzhencai/deeptracking/wiki/ALL-DETAILS-OF-deeptracking-project.))
 
-1.Graphics driver for navida
-![](https://github.com/Myzhencai/deeptracking/blob/develop/YvJ9qx.png)
 
-2.The default is python3 (the author uses python3 programming)
+<a name="user-content-Structure"></a>
 
-1# update-alternatives --list python
-2update-alternatives: error: no alternatives for python
+### [<span class="octicon octicon-link"></span>](#structure)Structure
 
-If the above error message appears, it means that an alternate version of Python has not been recognized by the update-alternatives command. Want to solve this problem, we need to update the alternative list, put python2.7 and python3.4 into it.
-
-1# update-alternatives --install / usr / bin / python python /usr/bin/python2.7 1
-2update-alternatives: using /usr/bin/python2.7 to provide / usr / bin / python (python) in auto mode
-3# update-alternatives --install / usr / bin / python python /usr/bin/python3.4 2
-4update-alternatives: using /usr/bin/python3.4 to provide / usr / bin / python (python) in auto mode
-
-The --install option uses several parameters for creating symbolic links. The last parameter specifies the priority of this option. If we do not set alternative options manually, the one with the highest priority will be selected. In this example, we set the priority for /usr/bin/python3.4 to 2, so the update-alternatives command will automatically set it to the default Python version.
-
-1# python --version
-2Python 3.4.2
-Next, we again list the available Python alternatives.
-
-1# update-alternatives --list python
-2/usr/bin/python2.7
-3/usr/bin/python3.4
-Now, we can use the command below at any time in the listed Python alternative version of the arbitrary switch.
-
-
-1# sudo update-alternatives --config python
-set the python3 as default.
-
-3.Install pip
-In the official website to download. Py file sudo python can install it to python3
-
-4.install tqdm
-
-
-![](https://github.com/Myzhencai/deeptracking/blob/develop/rCh2er.png)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-5.numpy 
-sudo apt-get install python3-numpy(the version can not be 1.14.0 or this can make the error showed bellow)
-6.opengl and glfw installed in accordance with libfreenect2
-Then :
-6.1 Install libfreenect2 + py3freenect2
-First of all, to install libfreenect2 Because of the subsequent installation process will use one of these very important library opengl and glfw (follow-up by pip install their respective python parser so that can be import  in Python)
-
-libfreenect2: https://github.com/OpenKinect/libfreenect2.git
-
-![](https://github.com/Myzhencai/deeptracking/blob/master/9Oqqwm.png)
-
-
-
-
-
-
-
-
-py3freenect:https://github.com/MathGaron/py3freenect2.git
-
-![](https://github.com/Myzhencai/deeptracking/blob/master/mk1twu.png)
-
-afer all do:
-pip install PyOpenGL PyOpenGL_accelerate
-pip install glfw
-7.plyfile 
-
-pip install plyfile(the author recommend to use version 0.4 and you can install it by source !!!!!!)
-8.scipy
-
-sudo apt-get install python3-scipy
-9.numpngw，pandas，skimage,slackclient
-
-sudo pip install numpngw
-sudo pip install pandas
-sudo pip install scikit-image
-sudo pip install slackclient
-10.PIL
-
-sudo apt-get install python3-pil
-
-11.opencv3.1.0(can not be opencv3.4 cause I failed many times !!!!!)
-Official website and this  can be installed crrectly due to follow-up to install python-aruco (very tedious requirements are highly easy to install the wrong, I remember must be 1.3.0 version !!!!!!) (red is a required item)
-All in accordance with the official website document install in linux operation, in addition to cmake part
-
-sudo apt-get install build-essential
-sudo apt-get install cmake git libgtk2.0-dev pkg-config libavcodec-dev libavformat-dev libswscale-dev
-cd ~ / opencv
-mkdir build
-cd build
-cmake -D CMAKE_BUILD_TYPE = RELEASE -D CMAKE_INSTALL_PREFIX = / usr / local -D BUILD_NEW_PYTHON_SUPPORT = ON -D PYTHON_EXECUTABLE = $ (which python3) ..
-make -j7
-sudo make install
-
-12.Python-aruco (error prone)
-![](https://github.com/Myzhencai/deeptracking/blob/develop/Z1r2Lx.png)
-
-
-
-After installing opencv3.4  you need to install aruco1.3.0:
-The official website to download version 1.3.0 unzip then go into the package to install it  according to readme, then follow the link to operate: https://github.com/fehlfarbe/python-aruco/tree/aruco1.3.0 Note that you can skip over numpy Installation If there is a problem in the implementation of swigbuild.sh In the issue to find the answer Eg EIGEN, arrayobject some of the first document can not find the issue in the issue of the answer, if not in accordance with the software installed on it will be incorrect, Be patient and try it several times, later may also need: export LD_LIBRARY_PATH = / usr / local / lib /: $ LD_LIBRARY_PATH can be imported in Python.
-
-13.pytorch (because of my python3.4 so github source is installed)
-https://github.com/pytorch/pytorch.git
-
-![](https://github.com/Myzhencai/deeptracking/blob/develop/RjsdZK.png)
-
-14. Hugh Perkins's pytorch
-The general process is Figure 1, of course, will jump to install torch: https://github.com/torch/distro.git
-Click the link in Figure 2 to get it: http://torch.ch/docs/getting-started.html#_
-Torch installed, and then return to the first figure in the process to go.
-
-![](https://github.com/Myzhencai/deeptracking/blob/develop/bhSKKs.png)
-
-![](https://github.com/Myzhencai/deeptracking/blob/develop/OebjEK.png)
-
-
-All dependencies are generally set up. Of course, the author provided the docker file, but the fatal error was that it could not be configured with python-aruco (tried n different builds).
-
+* * *
 # Data augmentation
 Data augmentation:
 In order to rebuild a more realistic scene, the author made data augmentation to the acquired training data, which is based on randomly providing the background for the training data and the corresponding occlusion of the 3D virtual  object.
@@ -422,6 +298,29 @@ As you can see, occlution can also be used as a verification part because it is 
 Please refer to my questions on the code in the project on the issue of the code, you can see the specific process of each step, mainly the graphics calculated a lot of non and beneficial phenomenon.
 
 At this point all the code is introduced, the main environment is too difficult to build. I am currently looking for ways to build a docker image that frees me from the hassles of building environments. Thanks to this project, I have conceptualized the process of implementing a specific project, and because the results are suboptimal
+
+<a name="user-content-FAQ"></a>
+
+### [<span class="octicon octicon-link"></span>](#faq)FAQ
+
+* * *
+
+
+**Q1**. Why my ply file just can not parsered by plyparser.py and it just like showed picture far from the paper?
+
+
+**A1**. According to our test ,you can not just pip install numpy cause this can make python-aruco failed and there is a big change in numpy (I do not remember the exact version),so you need to install numpy by sudo apt-get install python3-numpy.This will only install 1.8.2 version in ubuntu 14.4.05 .That should be fine.
+
+
+**Q2**.Why I can not use aruco.BoardConfiguration,aruco.BoardDetector?
+
+
+**A2**.The project use python-aruco1.3.0 so you can not just install it with pip .You need to install it manually and it is very easy to make a mistake cause it need to install opencv ,aruco1.3.0,swig and etc. We highly recommend  you to as per the shared linke to install everything: ([Intalltion Deep 6-DOF Tracking Dependences in Ubuntu](https://github.com/Myzhencai/deeptracking/wiki/ALL-DETAILS-OF-deeptracking-project.))
+
+
+For more issues , please just raise a issue so that we will share the solution(there are so many issue can not just list here.)
+
+
 
 
 My original, declined reproduced, if necessary, contact the author: Myzhencai@hotmail.com
