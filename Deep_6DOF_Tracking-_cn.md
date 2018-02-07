@@ -7,7 +7,7 @@
 1.  [概要](#Summary)
 2.  [示例视频](#Video)
 3.  [运行](#Quickstart)
-4.  [程序框架](#Structure)
+4.  [程序结构](#Structure)
 5.  [常见问题](#FAQ)
 
 
