@@ -1,3 +1,15 @@
+<a name="Top"></a>
+[\<< 返回主页](http://www.github.com/birlrobotics/birl_baxter/wiki/mainpage_cn)
+
+## Contents
+1.  [Summary](#Summary)
+2.  [Video](#Video)
+3.  [Quickstart](#Quickstart)
+4.  [Structure](#Structure)
+5.  [FAQ](#FAQ)
+
+
+
 # Dependences_installation
 
 1.Graphics driver for navida
