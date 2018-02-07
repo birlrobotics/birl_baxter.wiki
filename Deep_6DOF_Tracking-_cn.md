@@ -317,9 +317,13 @@ Please refer to my questions on the code in the project on the issue of the code
 
 **解答一**.根据我们的测试，你不能只是pip安装numpy因为这会使python-aruco失败，并且有一个巨大的变化在numpy中（我不记得确切的版本），所以你需要安装numpy通过sudo apt-get install python3-numpy这种方式.这种只会在ubuntu 14.4.05上安装1.8.2版本。这样应该没问题了。
 
-**问题一**.为什么我不能使用aruco.BoardConfiguration,aruco.BoardDetector？
+**问题二**.为什么我不能使用aruco.BoardConfiguration,aruco.BoardDetector？
 
-**解答一**.该项目使用python-aruco1.3.0，所以你不能只用pip安装它。你需要手动安装它，而这么做很容易犯错，因为它需要安装opencv，aruco1.3.0，swig等。我们强烈建议您按照我们共享的链接安装一切（[在ubuntu14.4.05上构建Deep_6DOF_Tracking的依赖环境]（https://github.com/Myzhencai/deeptracking/wiki/ALL-DETAILS-OF-deeptracking-project。））
+**解答二**.该项目使用python-aruco1.3.0，所以你不能只用pip安装它。你需要手动安装它，而这么做很容易犯错，因为它需要安装opencv，aruco1.3.0，swig等。我们强烈建议您按照我们共享的链接安装一切（[在ubuntu14.4.05上构建Deep_6DOF_Tracking的依赖环境]（https://github.com/Myzhencai/deeptracking/wiki/ALL-DETAILS-OF-deeptracking-project。））
+
+
+
+由于运行项目的环境搭建比较复杂，可能还有很多问题不能涉及，这里不能罗列所有问题如有疑问请提交issue我们会做出解答。
 
 
 
