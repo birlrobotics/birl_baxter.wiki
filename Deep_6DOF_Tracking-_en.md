@@ -73,7 +73,7 @@ At this point, the data required for data augmentation on the completion of the 
 
 # File_change_for_project
 Deeptracking code installation
-git clone (not need mention)
+git clone https://github.com/Myzhencai/deeptracking.git (not need mention)
 After all the environment dependences  are installed
 sudo python3 setup.py install
 
