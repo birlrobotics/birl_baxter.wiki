@@ -47,13 +47,14 @@ comming soon....
 D数据增广：
 为了还原更真实的场景，作者对获得的训练数据做了数据增广，具体过程是随机的为训练好的数据提供背景和相应的3维物体的遮挡
 由于作者并没有提供相应数据，读者需要自行下载。
+
 1）对于3维遮挡物：
 可以从http://graphics.stanford.edu/data/3Dscanrep/ 中随机下载一个作为遮挡即可。
 
 ![](https://github.com/Myzhencai/deeptracking/blob/develop/1I6snF.png)
 
 
-对于背景图片：
+2）对于背景图片：
 由于所需的背景图片要与作者提供的图片格式上一致，所以选用作者论文中提及的sun3d database ，
 读者可以去官网：http://sun3d.cs.princeton.edu/ 自行下载
 
