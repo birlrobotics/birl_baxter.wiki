@@ -77,7 +77,7 @@ sudo python3 setup.py install
 
 
 代码运行模式
-由于作者在创建项目时候导入参数主要借由json文件所以代码运行时候一般都是Python  xxxx.py -c xxxx.json
+由于作者在创建项目时候导入参数主要借由json文件所以代码运行时候一般都是python  xxxx.py -c xxxx.json
 
 1)json文件的设置
 首先查找相关文件位置结合作者提示如上图查找到相应的文件链接位置即可。
