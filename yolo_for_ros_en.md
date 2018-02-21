@@ -41,7 +41,7 @@ Git clone the package into your catkin workspace.
 
 `git clone --recursive https://github.com/Jiajie-Ye/darknet_ros.git`
 
-Then,often the yolo_ros.cpp file and modify the workspace name.(default workspace name:catkin_ws)
+Then,open the yolo_ros.cpp file and modify the workspace name.(default workspace name:catkin_ws)
 
 `char *cfg = "/home/catkin_ws/src/darknet_ros/cfg/yolo.cfg";`
 
@@ -107,7 +107,7 @@ Then,run the following command:
 
 `catkin_ws/src/darknet_ros/cfg/`
 
-Then,often the yolo_ros.cpp file and modify the current path of the weights and cfg files.
+Then,open the yolo_ros.cpp file and modify the current path of the weights and cfg files.
 
 `char *cfg = "/home/catkin_ws/src/darknet_ros/cfg/yolo.cfg";`
 
