@@ -53,7 +53,7 @@ Last,run the yolo_ros node and camera.
 
 `roslaunch darknet_ros yolo_kinect_ros.launch`
 
-
+![image](https://github.com/Jiajie-Ye/YOLO_for_ROS/blob/master/1298236437.jpg)
 
 
 <a name="user-content-Structure"></a>
@@ -66,7 +66,7 @@ When you run the launch file above, it starts up 2 nodes.
 The 1st one turn on the camera.
 
 The 2nd node it starts the YOLO that subscribe the camera topic.We use it to recognize the object in the image.
-
+![image](https://github.com/Jiajie-Ye/YOLO_for_ROS/blob/master/yolo%20node%20and%20topic%20from%202018-01-25%2022:29:17.png)
 
 <a name="user-content-FAQ"></a>
 
