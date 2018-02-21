@@ -13,3 +13,4 @@
 6. [The Illusion of a Thinking Machine (Not in Simulation)](https://github.com/sysurobotics/sysu_baxter/wiki/the_illusion_of_a_thinking_machine_en)
 7. [Collaborative Manipulation](https://github.com/sysurobotics/sysu_baxter/wiki/Collaborative_Manipulation_en) 
 8. [Openpose](https://github.com/birlrobotics/birl_baxter/wiki/OpenPose_cn) 
+9. [YOLO for ROS](https://github.com/birlrobotics/birl_baxter/wiki/yolo_for_ros_cn) 
