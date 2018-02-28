@@ -38,7 +38,7 @@ Before run this package,you need to install the required dependencies:
 -   PCL 1.7
 -   Boost version 1.50 or greater
 ----------
-Commands to install the required dependencies and run anticipation code on CAD-120 Subject 1 data:
+Commands to install the required dependencies and run anticipation code on CAD-120 Person 3 data:
 
 ```
 # install pcl
@@ -73,19 +73,19 @@ sh install_dependencies.sh
 
 # download data
 cd data/
-wget http://web3.cs.cornell.edu/pr/CAD-120/data/Subject1_rgbd_rawtext.tar.gz
-wget http://pr.cs.cornell.edu/humanactivities/data/Subject1_annotations.tar.gz
-tar -xvzf Subject1_annotations.tar.gz
-tar -xvzf Subject1_rgbd_rawtext.tar.gz
-mv  Subject1_rgbd_rawtext/*/*rgbd.txt  .
+wget http://web3.cs.cornell.edu/pr/CAD-120/data/Subject3_rgbd_rawtext.tar.gz
+wget http://pr.cs.cornell.edu/humanactivities/data/Subject3_annotations.tar.gz
+tar -xvzf Subject3_annotations.tar.gz
+tar -xvzf Subject3_rgbd_rawtext.tar.gz
+mv  Subject3_rgbd_rawtext/*/*rgbd.txt  .
 mkdir objects
 mkdir objects_tracked
-cp Subject1_annotations/*/objects/* objects/
-cp Subject1_annotations/*/objects_tracked/* objects_tracked/
-cp Subject1_annotations/*/*.bag .
-cp Subject1_annotations/*/*.txt .
-cat Subject1_annotations/*/activityLabel.txt  | grep -v END > activityLabel.txt
-cat Subject1_annotations/*/labeling.txt > labeling.txt
+cp Subject3_annotations/*/objects/* objects/
+cp Subject3_annotations/*/objects_tracked/* objects_tracked/
+cp Subject3_annotations/*/*.bag .
+cp Subject3_annotations/*/*.txt .
+cat Subject3_annotations/*/activityLabel.txt  | grep -v END > activityLabel.txt
+cat Subject3_annotations/*/labeling.txt > labeling.txt
 
 
 # run anticipation code 
@@ -116,9 +116,14 @@ perhaps module is not in module search path?
 **A1**. First, you should make sure that you executed the script *install_dependencies.sh* successfully. It's best to install the libraries with the same version listed in the script.
  Second, you should modify the path（*PYTHONPATH*） at the bottoｍ of the script.
  
-**Q2**. How to understand the code?
+**Q2**. Why do we use person 3 dataset here?
 
-**A2**. You can download the papers listed in the following websites:
+**A2**. We found that some things lost in the person 1 dataset after debuging. So we use person 3 dataset. The following is the link to dataset.
+http://pr.cs.cornell.edu/humanactivities/data.php#cad120
+
+**Q3**. How to understand the code?
+
+**A3**. You can download the papers listed in the following websites:
 http://pr.cs.cornell.edu/humanactivities/index.php
 
 http://pr.cs.cornell.edu/anticipation/index.php
