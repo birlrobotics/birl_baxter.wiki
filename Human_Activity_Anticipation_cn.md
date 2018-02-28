@@ -95,7 +95,6 @@ cd ../build/
 ./predict_seg ../data/ activityLabel.txt 1
 ```
 
-![image](https://github.com/Jiajie-Ye/YOLO_for_ROS/blob/master/1298236437.jpg)
 
 <a name="user-content-Structure"></a>
 
