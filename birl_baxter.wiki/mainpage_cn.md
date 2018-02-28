@@ -14,3 +14,4 @@
 7. [Collaborative Manipulation](https://github.com/sysurobotics/sysu_baxter/wiki/Collaborative_Manipulation_en) 
 8. [Openpose](https://github.com/birlrobotics/birl_baxter/wiki/OpenPose_cn) 
 9. [YOLO for ROS](https://github.com/birlrobotics/birl_baxter/wiki/yolo_for_ros_cn) 
+10. [Human activity anticipation](https://github.com/birlrobotics/birl_baxter/wiki/Human_Activity_Anticipation_cn)
