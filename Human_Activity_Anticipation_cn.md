@@ -15,11 +15,10 @@
 <a name="user-content-Summary"></a>
 ### [<span class="octicon octicon-link"></span>](#summary)概要
 ***
+人类感知的一个重要方面是期待, 我们在日常活动中广泛使用, 与其他人类以及周围环境进行互动。预测人类下一步将做什么活动 (以及如何做) 可以使辅助机器人提前计划在人类环境中进行反应性反应。此外, 预期甚至可以提高过去活动的检测准确性。在这项工作中, 我们代表每一个可能的未来使用一个预期的时间条件随机域 (ATCRF), 模型的丰富的时空关系, 通过对象启示。然后, 我们认为每个  ATCRF  作为一个粒子, 并代表在潜在的未来的分布使用一组粒子
 
-这是包提供一个ROS接口去运行YOLO，使YOLO作为一个节点去订阅摄像头的一个话题，同时可以选择使用KInect或是电脑自带的摄像头去实现物体的实时追踪（默认的相机是Kinect）。若使用其他相机，需要在yolo_ros.cpp文档中改变所订阅的话题名称。
-此外，这个包含有几个已经训练好的模型，默认使用的是yolo.weights，你也可以使用自己训练的模型，不要忘了在yolo_ros.cpp文档中要匹配物体的标签。
 
-这个包已经在Ubuntu14.04系统下的ROS Indigo中测试成功。
+这个包已经在Ubuntu14.04系统下成功编译。
 
 
 <a name="user-content-Video"></a>
@@ -29,7 +28,7 @@
 * * *
 <a href="http://v.youku.com/v_show/id_XMzM4MzA5ODAyNA==.html?spm=a2hzp.8244740.0.0"></a>
 
-[![IMAGE ALT TEXT](http://static.youku.com/index/img/header/yklogo_h.png)](http://v.youku.com/v_show/id_XMzM4MzA5ODAyNA==.html?spm=a2hzp.8244740.0.0 "CMU openpose")
+[![IMAGE ALT TEXT](http://static.youku.com/index/img/header/yklogo_h.png)](https://www.youtube.com/watch?time_continue=9&v=dZyp41qBZBE "cornell anticipation project")
 
 <a name="user-content-Quickstart"></a>
 
@@ -37,25 +36,64 @@
 
 * * *
 
-在运行这个包这前需要安装CUDA8.0，安装过程建议根据官网的安装指南，较为复杂但是是最稳妥的安装办法，此外，还要修改文档中工作空间的名字：
+在运行这个包之前，你需要安装以下依赖项
+-   OpenCV version 2.4 or greater (dev version or install from source)
+-   PCL 1.7
+-   Boost version 1.50 or greater
+----------
+以下是安装依赖项的命令行。本项目的代码将运行在CAD-120第一组数据集中。
+```
+# 安装 pcl 点云库
+sudo add-apt-repository ppa:v-launchpad-jochen-sprickerhof-de/pcl 
+sudo apt-get update
+sudo apt-get install libpcl-all
 
-首先，把整个包复制到你的工作空间中去。
+# 安装 opencv
+sudo apt-get install libopencv-dev
+#install boost 1.50
+wget http://sourceforge.net/projects/boost/files/boost/1.50.0/boost_1_50_0.tar.bz2
+tar --bzip2 -xf boost_1_50_0.tar.bz2
+#If you prefer to install boost to a specific directory use the following instead
+# ./bootstrap.sh --prefix=path/to/installation/prefix
+./bootstrap.sh
+./b2
+sudo ./b2 install
 
-`cd catkin_ws/src`
+# 下载代码
+git clone https://github.com/nathantsoi/human_activity_anticipation
 
-`git clone --recursive https://github.com/Jiajie-Ye/darknet_ros.git`
+# 编译
+cd human_activity_anticipation/build
+cmake ..
+make
+cd ../src/pyobjs
+make
 
-然后，打开yolo_ros.cpp文档，并修改其中工作空间的名称（默认的工作空间名称为：catkin_ws）
+#安装机器学习代码的依赖项
+cd ../../
+sh install_dependencies.sh
 
-`char *cfg = "/home/catkin_ws/src/darknet_ros/cfg/yolo.cfg";`
+# 下载数据集
+cd data/
+wget http://web3.cs.cornell.edu/pr/CAD-120/data/Subject1_rgbd_rawtext.tar.gz
+wget http://pr.cs.cornell.edu/humanactivities/data/Subject1_annotations.tar.gz
+tar -xvzf Subject1_annotations.tar.gz
+tar -xvzf Subject1_rgbd_rawtext.tar.gz
+mv  Subject1_rgbd_rawtext/*/*rgbd.txt  .
+mkdir objects
+mkdir objects_tracked
+cp Subject1_annotations/*/objects/* objects/
+cp Subject1_annotations/*/objects_tracked/* objects_tracked/
+cp Subject1_annotations/*/*.bag .
+cp Subject1_annotations/*/*.txt .
+cat Subject1_annotations/*/activityLabel.txt  | grep -v END > activityLabel.txt
+cat Subject1_annotations/*/labeling.txt > labeling.txt
 
-`char *weights = "/home/catkin_ws/src/darknet_ros/weights/yolo.weights";`
 
-最后，编译这个包.
-
-接下来就可以运行这个包了。
-
-`roslaunch darknet_ros yolo_kinect_ros.launch`
+# 运行代码
+cd ../build/
+./predict_seg ../data/ activityLabel.txt 1
+```
 
 ![image](https://github.com/Jiajie-Ye/YOLO_for_ROS/blob/master/1298236437.jpg)
 
@@ -64,13 +102,7 @@
 ### [<span class="octicon octicon-link"></span>](#structure)程序结构
 
 * * *
-当你运行了上述的启动文件，它会启动两个节点。
-
-第一个节点是相机。
-
-第二个节点是YOLO，这个节点会订阅一个相机的话题，我们通过这个节点来识别图像中的物体。
-
-![image](https://github.com/Jiajie-Ye/YOLO_for_ROS/blob/master/yolo%20node%20and%20topic%20from%202018-01-25%2022:29:17.png)
+等待更正
 
 
 
@@ -81,41 +113,16 @@
 * * *
 
 
-**问题一**. 如何使用其他相机
+**问题一**. 运行代码时，你可能会遇到以下错误
+COULD NOT LOAD MODULE "*svmstruct_mrf_act_dyn*"!
+perhaps module is not in module search path?
 
-**解答一**. 为了能够使用其他相机，你需要修改对应的订阅话题的名称并且修改启动文件。
-
-例如，我想使用自带的摄像头，仅需要修改对应的话题名称，如下的①②③：
-
-`const std::string CAMERA_TOPIC_NAME = "/camera/rgb/image_raw";//1`
-
-`const std::string CAMERA_WIDTH_PARAM ="/yolo_ros/image_width";//2`
-
-`const std::string CAMERA_HEIGHT_PARAM ="/yolo_ros/image_height";//3`
-
-`//const std::string CAMERA_TOPIC_NAME = "/usb_cam/image_raw";//①`
-
-`//const std::string CAMERA_WIDTH_PARAM = "/usb_cam/image_width";//②`
-
-`//const std::string CAMERA_HEIGHT_PARAM = "/usb_cam/image_height";//③`
-
-然后修改完启动文件后，启动如下命令:
-
-`roslaunch darknet_ros yolo_webcam_ros.launch`
+**解答一**. 首先，你要确认一下你是否成功运行了脚本文件*install_dependencies.sh*。若不成功，则需要手动通过源码安装相应版本的库。
+然后，你要根据电脑中代码的存放位置，修正脚本里面的环境变量*PYTHONPATH*。
 
 
-**问题二**. 如何使用其他训练模型
+**问题二**. 如何读懂这份代码？
 
-**解答一**.首先，你需要将weights和cfg文件添加到如下目录中：
-
-`catkin_ws/src/darknet_ros/weights/`
-
-`catkin_ws/src/darknet_ros/cfg/`
-
-然后，打开yolo_ros.cpp文档和修改对应的weights和cfg文档的名称。
-
-`char *cfg = "/home/catkin_ws/src/darknet_ros/cfg/yolo.cfg";`
-
-`char *weights = "/home/catkin_ws/src/darknet_ros/weights/yolo.weights";`
-
-编译完成后运行即可。
+**解答一**.你可以从以下网站下载相应的论文进行阅读，有助于你理解代码。
+http://pr.cs.cornell.edu/humanactivities/index.php
+http://pr.cs.cornell.edu/anticipation/index.php
