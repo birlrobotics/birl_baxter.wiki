@@ -41,7 +41,7 @@
 -   PCL 1.7
 -   Boost version 1.50 or greater
 ----------
-以下是安装依赖项的命令行。本项目的代码将运行在CAD-120第一组数据集中。
+以下是安装依赖项的命令行。本项目的代码将运行在CAD-120第三组数据集中。
 ```
 # 安装 pcl 点云库
 sudo add-apt-repository ppa:v-launchpad-jochen-sprickerhof-de/pcl 
@@ -75,19 +75,19 @@ sh install_dependencies.sh
 
 # 下载数据集
 cd data/
-wget http://web3.cs.cornell.edu/pr/CAD-120/data/Subject1_rgbd_rawtext.tar.gz
-wget http://pr.cs.cornell.edu/humanactivities/data/Subject1_annotations.tar.gz
-tar -xvzf Subject1_annotations.tar.gz
-tar -xvzf Subject1_rgbd_rawtext.tar.gz
-mv  Subject1_rgbd_rawtext/*/*rgbd.txt  .
+wget http://web3.cs.cornell.edu/pr/CAD-120/data/Subject３_rgbd_rawtext.tar.gz
+wget http://pr.cs.cornell.edu/humanactivities/data/Subject３_annotations.tar.gz
+tar -xvzf Subject３_annotations.tar.gz
+tar -xvzf Subject３_rgbd_rawtext.tar.gz
+mv  Subject３_rgbd_rawtext/*/*rgbd.txt  .
 mkdir objects
 mkdir objects_tracked
-cp Subject1_annotations/*/objects/* objects/
-cp Subject1_annotations/*/objects_tracked/* objects_tracked/
-cp Subject1_annotations/*/*.bag .
-cp Subject1_annotations/*/*.txt .
-cat Subject1_annotations/*/activityLabel.txt  | grep -v END > activityLabel.txt
-cat Subject1_annotations/*/labeling.txt > labeling.txt
+cp Subject３_annotations/*/objects/* objects/
+cp Subject３_annotations/*/objects_tracked/* objects_tracked/
+cp Subject３_annotations/*/*.bag .
+cp Subject３_annotations/*/*.txt .
+cat Subject３_annotations/*/activityLabel.txt  | grep -v END > activityLabel.txt
+cat Subject３_annotations/*/labeling.txt > labeling.txt
 
 
 # 运行代码
