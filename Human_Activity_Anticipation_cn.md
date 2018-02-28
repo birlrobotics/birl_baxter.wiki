@@ -120,9 +120,15 @@ perhaps module is not in module search path?
 然后，你要根据电脑中代码的存放位置，修正脚本里面的环境变量*PYTHONPATH*。
 
 
-**问题二**. 如何读懂这份代码？
+**问题二**. 关于数据集选用。
 
-**解答一**.你可以从以下网站下载相应的论文进行阅读，有助于你理解代码。
+**解答二**.在其官网上，CAD-120共有４组数据集。经过测试，Person 1 的数据集缺失文件，所以建议选用第三组数据。
+http://pr.cs.cornell.edu/humanactivities/data.php#cad120
+
+
+**问题三**. 如何读懂这份代码？
+
+**解答三**.你可以从以下网站下载相应的论文进行阅读，有助于你理解代码。
 http://pr.cs.cornell.edu/humanactivities/index.php
 
 http://pr.cs.cornell.edu/anticipation/index.php
