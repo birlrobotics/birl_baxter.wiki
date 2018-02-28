@@ -100,7 +100,7 @@ cd ../build/
 ### [<span class="octicon octicon-link"></span>](#structure)Structure
 
 * * *
-![image](https://github.com/Jiajie-Ye/YOLO_for_ROS/blob/master/yolo%20node%20and%20topic%20from%202018-01-25%2022:29:17.png)
+waiting for adding...
 
 <a name="user-content-FAQ"></a>
 
@@ -120,4 +120,5 @@ perhaps module is not in module search path?
 
 **A2**. You can download the papers listed in the following websites:
 http://pr.cs.cornell.edu/humanactivities/index.php
+
 http://pr.cs.cornell.edu/anticipation/index.php
