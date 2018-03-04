@@ -129,8 +129,10 @@ http://pr.cs.cornell.edu/humanactivities/data.php#cad120
 feats = concatenate((skel_sel_feats,skel_add_feats),1)
 numpy.core._internal.AxisError: axis 1 is out of bounds for array of dimension 1
 
-**解答三**. 在早期版本的numpy中，当你运行`Z = np.concatenate((X,Y),1)`,其中X和Y是一维向量，它会跑出警告
+**解答三**. 在早期版本的numpy中，当你运行`Z = np.concatenate((X,Y),1)`,其中X和Y是一维向量，它会抛出警告
+
 Warning: axis != 0 for ndim == 1; this will raise an error in future versions of numpy.
+
 所以当我们使用比较新版本的numpu时，且当Ｘ和Ｙ是一维向量时，我们应该运行`Z = np.concatenate((X,Y))`.
 
 **问题四**. 如何读懂这份代码？
