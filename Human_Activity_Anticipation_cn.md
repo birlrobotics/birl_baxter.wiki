@@ -125,10 +125,17 @@ perhaps module is not in module search path?
 **解答二**.在其官网上，CAD-120共有４组数据集。经过测试，Person 1 的数据集缺失文件，所以建议选用第三组数据。
 http://pr.cs.cornell.edu/humanactivities/data.php#cad120
 
+**问题三**. 运行代码时，你可能会遇到以下错误
+feats = concatenate((skel_sel_feats,skel_add_feats),1)
+numpy.core._internal.AxisError: axis 1 is out of bounds for array of dimension 1
 
-**问题三**. 如何读懂这份代码？
+**解答三**. 在早期版本的numpy中，当你运行`Z = np.concatenate((X,Y),1)`,其中X和Y是一维向量，它会跑出警告
+Warning: axis != 0 for ndim == 1; this will raise an error in future versions of numpy.
+所以当我们使用比较新版本的numpu时，且当Ｘ和Ｙ是一维向量时，我们应该运行`Z = np.concatenate((X,Y))`.
 
-**解答三**.你可以从以下网站下载相应的论文进行阅读，有助于你理解代码。
+**问题四**. 如何读懂这份代码？
+
+**解答四**.你可以从以下网站下载相应的论文进行阅读，有助于你理解代码。
 http://pr.cs.cornell.edu/humanactivities/index.php
 
 http://pr.cs.cornell.edu/anticipation/index.php
