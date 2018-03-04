@@ -126,7 +126,9 @@ numpy.core._internal.AxisError: axis 1 is out of bounds for array of dimension 1
 
 **A3**. You can check if the error is raised by numpy.concatenate() .
 There is a warming when you run `Z = np.concatenate((X,Y),1)` in the early version of numpy. X and Y are one-dimensional vectors.
+
 Warning: axis != 0 for ndim == 1; this will raise an error in future versions of numpy.
+
 If you use the latest version of numpy, you will meet the error. So, you should run `Z = np.concatenate((X,Y))` when the X and Y are one-dimensional vectors.
 
 **Q4**. How to understand the code?
