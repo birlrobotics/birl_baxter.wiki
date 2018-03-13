@@ -131,6 +131,10 @@ Warning: axis != 0 for ndim == 1; this will raise an error in future versions of
 
 If you use the latest version of numpy, you will meet the error. So, you should run `Z = np.concatenate((X,Y))` when the X and Y are one-dimensional vectors.
 
+**Q4**. The dataset is too big and my computer is too slow to run it.
+
+**A4**. After you download the dataset and preprocess it, you can modify the activityLabel.txt by deleting some human activity row by row. Then the computing comsunption will decrease.
+
 **Q4**. How to understand the code?
 
 **A4**. You can download the papers listed in the following websites:
