@@ -29,7 +29,10 @@ What you need to do is just as per the instruction : ([Intalltion Deep 6-DOF Tra
 ### [<span class="octicon octicon-link"></span>](#video)Video
 
 * * *
-comming soon....
+<a href="http://v.youku.com/v_show/id_XMzQ1OTY4NTcyMA==.html?spm=a2hzp.8244740.0.0"></a>
+
+[![IMAGE ALT TEXT](http://static.youku.com/index/img/header/yklogo_h.png)](http://v.youku.com/v_show/id_XMzQ1OTY4NTcyMA==.html?spm=a2hzp.8244740.0.0 "deeptracking")
+
 
 
 <a name="user-content-Quickstart"></a>
