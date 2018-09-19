@@ -1,7 +1,7 @@
 <a name="Top"></a>
 [\<< back to Mainpage](http://www.github.com/birlrobotics/birl_baxter/wiki/mainpage_en)
 
-EN | [中文](http://www.github.com/birlrobotics/birl_baxter/wiki/face_follower_cn)
+EN | [中文]()
 
 #Demo 12 - RL_baxter_demo
 ***
