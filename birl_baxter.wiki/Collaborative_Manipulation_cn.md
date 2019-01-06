@@ -3,12 +3,12 @@
 
 [EN](http://www.github.com/birlrobotics/birl_baxter/wiki/Collaborative_Manipulation_en) | 中文
 
-#示例 10 - 双手持球运动
+# 示例 10 - 双手持球运动
 ***
 ***
 
 
->#####导航栏
+>##### 导航栏
 1. <a href="#Summary">概要</a>
 2. <a href="#Video">示例视频</a>
 3. <a href="#Quickstart">运行</a>
@@ -20,18 +20,18 @@
 
 
 <a name="Summary"></a>
-###概要
+### 概要
 ***
 *baxter_dqcontrol* 是一个使 baxter 保持双手持球的程序节点 (node) 。<br />
 到目前为止这个程序结点 (node) 只在运行于 Ubuntu 14.04 的 ROS indigo 版本上进行测试。如果你在该版本或者其它版本上运行我们的代码期间遇到问题，请联系我们。<br />
-#####文件位置:
+##### 文件位置:
 - ./demos/demos_sysu_baxter/src/ros_dqcontorl
 
-#####订阅的话题 (Subscriptions):
+##### 订阅的话题 (Subscriptions):
 - /robot/digital_io/left_itb_button0/state
 
 
-#####发布的话题 (Publications):
+##### 发布的话题 (Publications):
 - /baxter_dqcontrol/left/pose
 - /baxter_dqcontrol/right/pose
 - /baxter_dqcontrol/left/error_info
@@ -39,14 +39,14 @@
 
 
 <a name="Video"></a>
-###示例视频
+### 示例视频
 ***
 <a href="https://www.youtube.com/watch?v=9F1A14m00h8"><img src="http://img.youtube.com/vi/9F1A14m00h8/0.jpg"/></a>
 [![IMAGE ALT TEXT](http://static.youku.com/index/img/header/yklogo_h.png)](http://v.youku.com/v_show/id_XMTI4Mzc4NzEwMA==.html "Baxter Collaborative Manipulation")
 
 
 <a name="Quickstart"></a>
-###运行
+### 运行
 ***
 在你运行这个程序结点 (node) 前, 请确认你的电脑已经正确与 baxter 建立了连接。接着移动baxter的左右手臂，令baxter双手持球，然后启动机器人关节轨迹运动服务请在终端中运行：
 
@@ -66,7 +66,7 @@
 
 
 <a name="Structure"></a>
-###程序框架
+### 程序框架
 ***
 当你运行上面的**baxter_dq_control**节点后，主要会两件事情。
 <br />**第一个**是初始化相对位置，当你按动baxter左手上的按钮时，程序就会记录此时两只手臂的相对位置。也是期望的相对位置。
@@ -74,9 +74,9 @@
 <br /><br /><br />
 
 <a name="Reference"></a>
-###参考
+### 参考
 http://sdk.rethinkrobotics.com/wiki/Collaborative_Manipulation
 
 <a name="FAQ"></a>
-###常见问题
+### 常见问题
 ***
