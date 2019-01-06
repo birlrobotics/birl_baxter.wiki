@@ -37,22 +37,22 @@ After finishing the steps above, A full human skeleton model appears on the soft
 
 ### 4.Transferring Data to Ubuntu Linux
 
-The communication between Window and Linux through UDP protocol. After receiving data from Windows, every IMU sensor will be published as tf tree in the Ubuntu side. Two computers are needed, one is running Xsens MVN 2018, and the other is  running Ubuntu Linux. Two computers must connect to the same WIFI or it is better to use a cable to connect to the same router which is more stable.
+- The communication between Window and Linux through UDP protocol. After receiving data from Windows, every IMU sensor will be published as tf tree in the Ubuntu side. Two computers are needed, one is running Xsens MVN 2018, and the other is  running Ubuntu Linux. Two computers must connect to the same WIFI or it is better to use a cable to connect to the same router which is more stable.
 
-git clone this repository to your src folder: 
+- git clone this repository to your src folder: 
 ```
 $ git clone https://github.com/shawn8583/xsens_mvn_deploy.git
 ```
 go to the top of your ros workspace and compile the code
 
-To receive data successfully, you need to check the IP address using:
+- To receive data successfully, you need to check the IP address using:
 ```
 $ ifconfig
 ```
-Go back to the computer running Windows, 
+- Go back to the computer running Windows, 
 `click Options -> Preferences -> Miscellaneous -> Network Streamer ` 
 
-and do the following (Very Important):
+- And do the following steps(Very Important):
 ```
 1) Click “add”
 
@@ -68,7 +68,7 @@ and do the following (Very Important):
 
 7) Other stuff can leave as default, it doesn’t matter.
 ```
-Run the ros package to receive data:
+- Run the ros package to receive data:
 ```
 $ rosrun xsens_data_tf xsens_data_tf_broadcaster
 ```
@@ -77,7 +77,7 @@ If there’s still a live skeleton figure displaying on the Xsens Software in th
 
 ### 5.Visualization in Rviz
 
-To visualize data received published by rostopic
+- To visualize data received published by rostopic
 ```
 $ rosrun rviz rviz
 ```
@@ -94,7 +94,6 @@ The rviz should be able to visualize a live skeleton now.
 End of this tutorial, thanks!
 
 Wish this will be helpful : )
-
 
 
 If you have any question, please contact:
