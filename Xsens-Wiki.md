@@ -98,6 +98,8 @@ Wish this will be helpful : )
 
 If you have any question, please contact:
 ```
-Tony, Email: 470963660@qq.com
+Shawn: Shawn8583@163.com
+Tony: 470963660@qq.com
+
 Contributor: Shawn and Tony
 ```
