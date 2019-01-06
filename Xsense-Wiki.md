@@ -95,6 +95,10 @@ End of this tutorial, thanks!
 
 Wish this will be helpful : )
 
-Contributor: Shawn and Tony
+
+
 If you have any question, please contact:
-`Tony, Email: 470963660@qq.com`
+```
+Tony, Email: 470963660@qq.com
+Contributor: Shawn and Tony
+```
