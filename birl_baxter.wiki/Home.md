@@ -67,13 +67,13 @@ source ~/.bashrc
 All binaries can be conveniently downloaded through a script. Do as follows:
 
 1. Get the file and download it.
-`````
+```
 wget https://raw.githubusercontent.com/birlrobotics/birl_baxter/master/birl-prereq.sh
-````
+```
 2. Execute it:
-````
+```
 sh birl-prereq.sh
-````
+```
 
 ## Create the Baxter Workspace
 - We recommend to create a baxter workspace in which to place all baxter related code (rethink robotics code and our code). If you are starting from scratch do the following:
