@@ -15,7 +15,7 @@ Download MVN Analyze 2019: https://www.xsens.com/download/MVN/mvn2019/mvn_2019_0
 
 - First a valid license (provided by Xsense canpany) is needed before opening the software, the license looks like a USB stick and can be found in the backpack. Insert the license just like a normal USB device.
 
-- Open the software, `click Open -> New Session`, A window will ask you to fill user's body measurement data. Follow these two videos to create new session: 
+- Open the software, `click Open -> New Session`, then A window will ask you to fill user's body measurement data. Follow these two videos to create new session: 
 - Setup record session: https://tutorial.xsens.com/video/set-up-a-recording-session 
 - Measure the body data: https://tutorial.xsens.com/video/body-measurements. 
 
