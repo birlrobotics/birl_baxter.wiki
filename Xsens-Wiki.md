@@ -1,4 +1,4 @@
-# Xsense Tutorial
+# Xsens Tutorial
 
 ### 1. Installing Software in Windows
 
