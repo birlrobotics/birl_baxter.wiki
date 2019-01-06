@@ -16,7 +16,7 @@ The following repositories need to be placed in a working ROS workspace(s) (see 
 
 We recommend placing all workspaces in a folder called ~/ros/yourdistro, such as: ~/ros/indigo. 
 
-You will also need git (sudo apt-get install git) to clone the repos. After you have cloned them, you will need to run catkin_make from the top of your workspace (i.e. ./baxter_ws) and you will need to source your workspace. 
+You will also need git (`sudo apt-get install git`) to clone the repos. After you have cloned them, you will need to run catkin_make from the top of your workspace (i.e. ./baxter_ws) after that you  need to source your workspace (`source ./baxter_ws/devel/setup.sh`). 
 
 (1) RBX Workspace (code from the book ROS-By-Example)
 - Set the rbx code in catkin_ws as shown below,
@@ -34,7 +34,7 @@ catkin_make
 - Finally, after doing catkin_make, place the newly created ~/ros/indigo/catkin_ws/devel/setup.bash file inside .bashrc
 ````
 cd ~
-emacs .bashrc
+emacs .bashrc (emacs is an editor, you can chose your favorite editor as you like i.e. gedit )
 source ~/ros/indigo/rbx_ws/devel/setup.bash
 ````
 - Exit the emacs editor Cx+Cc
@@ -91,7 +91,7 @@ $ catkin_make
 catkin_make -DCATKIN_WHITELIST_PACKAGES="force_controller" 
 ```
 
-If you want to ignore a package, go to that package and create a file called CATKIN_IGNORE. An easy way to do that is using the editor touch. For example:
+If you want to ignore a package, go to that package and create a file called `CATKIN_IGNORE`. An easy way to do that is using the editor touch. For example:
 
 ```
 roscd _package_name_
@@ -152,6 +152,7 @@ $ cd .gazebo            # don't miss the dot, it indicates it's a hidden folder.
 $ ls                    # you should see a models folder, if not, create it.
 $ cd models
 $  wget -r http://models.gazebosim.org/            # downloads all the models automatically. 
+Due to the slow downloading speed, we also recommend you downloading from this website https://bitbucket.org/osrf/gazebo_models/downloads/  and put the downloaded file into `models`
 ```
 Now we need to update Gazebo's environment path variable to look into this new location. To do so you will set the new path in the .bashrc file. You can do so in the last line of the file
 ````
