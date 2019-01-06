@@ -90,7 +90,10 @@ $ catkin_make
 ```
 catkin_make -DCATKIN_WHITELIST_PACKAGES="force_controller" 
 ```
-
+- if you want to catkin_make all packages after you used the flag:
+```
+catkin_make -DCATKIN_WHITELIST_PACKAGES="" 
+```
 If you want to ignore a package, go to that package and create a file called `CATKIN_IGNORE`. An easy way to do that is using the editor touch. For example:
 
 ```
