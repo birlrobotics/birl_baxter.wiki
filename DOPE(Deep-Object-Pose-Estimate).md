@@ -47,7 +47,7 @@ Any questions are welcome!
 1. Edit config info (if desired) in `~/catkin_ws/src/dope/config/config_pose.yaml`
     * `topic_camera`: RGB topic to listen to
     * `topic_publishing`: topic name for publishing
-    * `weights`: dictionary of object names and there weights path name, **comment out any line to disable detection/estimation of that object**
+    * `weights`: dictionary of object names and their weights path name, **comment out any line to disable detection/estimation of that object**
     * `dimension`: dictionary of dimensions for the objects  (key values must match the `weights` names)
     * `draw_colors`: dictionary of object colors  (key values must match the `weights` names)
     * `camera_settings`: dictionary for the camera intrinsics; edit these values to match your camera
