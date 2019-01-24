@@ -97,7 +97,7 @@ DOPE(Deep Object Pose Estimation)system由英伟达实验室研发。您可以�
   >> 3. 为了从`belied maps`中提取出单个物体还有重建物体的位姿，本工作使用了贪婪算法以及PnP算法来处理那两个目标图。          
    >> ![Literature Overview](https://i.imgur.com/rJMEkOn.gif)
 	 
-## 矿建
+## 框架
 > 下面是这个仓库的框架：    
 ![](https://i.imgur.com/XPOUJGH.png)   
      
