@@ -102,7 +102,7 @@ Any questions are welcome!
 ![](https://i.imgur.com/XPOUJGH.png)   
      
 > The neural network used in this work are following:   
-> ![Neural Network](https://i.imgur.com/KaaH6vA.gif)
+> ![Neural Network](https://i.imgur.com/vaPRxSG.gif)
 ## Video
 
 
