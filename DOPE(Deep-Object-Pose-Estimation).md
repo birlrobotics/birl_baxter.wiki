@@ -1,4 +1,4 @@
-[EN]()|CN
+[EN](https://github.com/birlrobotics/birl_baxter/wiki/DOPE(Deep-Object-Pose-Estimate))|CN
 
 ## 内容列表
 - [概要](#概要)  
