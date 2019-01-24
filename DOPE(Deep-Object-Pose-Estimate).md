@@ -1,5 +1,7 @@
 EN|[CN](https://github.com/birlrobotics/birl_baxter/wiki/DOPE(Deep-Object-Pose-Estimation))
 
+> We updated the code in our group, please check [here](https://github.com/birlrobotics/Deep_Object_Pose/tree/dev).(Remember to change the branch to `dev`)    
+
 ## Contents List
 - [Summary](#Summary)  
 - [Prerequisites](#Prerequisites)
