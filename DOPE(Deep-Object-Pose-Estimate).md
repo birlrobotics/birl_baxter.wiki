@@ -1,7 +1,3 @@
-# DOPE(Deep Object Pose Estimate)
-
-----------
-
 EN|[CN]()
 
 ## Contents List
@@ -27,7 +23,7 @@ Any questions are welcome!
 3. CUDA 8.0(tested);  
 4. CUDNN 6.0(tested);    
 
-  *To install CUDA && CUDNN, you can check [here](https://blog.csdn.net/Hansry/article/details/81008210).(This blog was writen in chinese. If you have ang questions, feel free to contact us.)*
+  > To install CUDA && CUDNN, you can check [here](https://blog.csdn.net/Hansry/article/details/81008210).(This blog was writen in chinese. If you have ang questions, feel free to contact us.)*
 ## Quickstart  
  > Note: The name of workspace(*catkin_ws*) below should be changed into yours.    
 
