@@ -106,7 +106,8 @@ Any questions are welcome!
 > The neural network used in this work are following:   
 > ![Neural Network](https://i.imgur.com/vaPRxSG.gif)
 ## Video
-
+[![](https://i.imgur.com/sHjC2E4.png)](http://v.youku.com/v_show/id_XNDAzMzc0MjA5Ng==.html?spm=a2hzp.8244740.0.0)  
+> You can watch the official video [here](https://www.youtube.com/watch?v=yVGViBqWtBI&feature=youtu.be)
 
 ## FAQ
 For common question, please check [here](https://github.com/NVlabs/Deep_Object_Pose/issues).
