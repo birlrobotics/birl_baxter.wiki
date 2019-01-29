@@ -104,7 +104,8 @@ DOPE(Deep Object Pose Estimation)system由英伟达实验室研发。您可以�
 > 下面是使用的神经网络架构:   
 > ![Neural Network](https://i.imgur.com/vaPRxSG.gif)
 ## 视频
-
+[![](https://i.imgur.com/sHjC2E4.png)](http://v.youku.com/v_show/id_XNDAzMzc0MjA5Ng==.html?spm=a2hzp.8244740.0.0)  
+> 您可以点击[这里](https://www.youtube.com/watch?v=yVGViBqWtBI&feature=youtu.be)观看官方的视频。
 
 ## 常见问题
 对于很多常见的问题, 请查看[这里](https://github.com/NVlabs/Deep_Object_Pose/issues).
