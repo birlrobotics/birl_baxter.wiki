@@ -1,4 +1,4 @@
-Welcome to the GDUT Biomimetics and Intelligent Robotics Lab (BIRLs) repository, birl_baxter wiki!<br />
+Welcome to the BIRL repository, birl_baxter wiki!<br />
 
 Our code currently uses ROS Noetic and Ubuntu 20.04. Please take a look at all of our [demos](http://www.github.com/birlrobotics/birl_baxter/wiki/mainpage_en).
 
