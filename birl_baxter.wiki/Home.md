@@ -1,6 +1,10 @@
 Welcome to the BIRL repository, birl_baxter wiki!<br />
 
-Our code currently uses ROS Noetic and Ubuntu 20.04. Please take a look at all of our [demos](http://www.github.com/birlrobotics/birl_baxter/wiki/mainpage_en).
+Our code currently uses ROS Noetic and Ubuntu 20.04. Please take a look at all of our [demos](http://www.github.com/birlrobotics/birl_baxter/wiki/mainpage_en). However, the instructions below were set for Indigo. There should be small changes to Noetic.
+- i.e. update shebang line from #!/usr/bin/env python2 to #!/usr/bin/env python3
+- i.e. change cmake_minimum_required(VERSION 3.0.2) in CMakeLists.txt
+- i.e. may need to update python's xrange to range or dict's viewitems() to items()
+
 
 To use this repo, please follow the following Installation Instructions.
 
@@ -14,7 +18,7 @@ Our repository has a growing number of dependencies. Please realize that this li
 ### Source Repo's
 The following repositories need to be placed in a working ROS workspace(s) (see the following link for a tutorial: http://wiki.ros.org/catkin/Tutorials/create_a_workspace). 
 
-We recommend placing all workspaces in a folder called ~/ros/yourdistro, such as: ~/ros/indigo. 
+We recommend placing all workspaces in a folder called ~/ros/yourdistro, such as: ~/ros/noetic/catkin_ws. 
 
 You will also need git (`sudo apt-get install git`) to clone the repos. After you have cloned them, you will need to run catkin_make from the top of your workspace (i.e. ./baxter_ws) after that you  need to source your workspace (`source ./baxter_ws/devel/setup.sh`). 
 
@@ -23,9 +27,9 @@ You will also need git (`sudo apt-get install git`) to clone the repos. After yo
 - git clone two repositories for rbx1 and rbx2, and
 - catkin_make from the top of the workspace
 ````
-cd ~/ros/indigo/catkin_ws
+cd ~/ros/noetic/catkin_ws
 (if not created then, mkdir -p catkin_ws/src)
-source /opt/ros/indigo/setup.bash
+source /opt/ros/noetic/setup.bash
 git clone https://github.com/pirobot/rbx1.git 
 git clone https://github.com/pirobot/rbx2.git 
 cd ..
@@ -35,7 +39,7 @@ catkin_make
 ````
 cd ~
 emacs .bashrc (emacs is an editor, you can chose your favorite editor as you like i.e. gedit )
-source ~/ros/indigo/rbx_ws/devel/setup.bash
+source ~/ros/noetic/rbx_ws/devel/setup.bash
 ````
 - Exit the emacs editor Cx+Cc
 - re-source the .bashrc file in all your terminals:
@@ -55,7 +59,7 @@ catkin_make
 
 cd ~
 emacs .bashrc
-source ~/ros/indigo/catkin_ws/devel/setup.bash
+source ~/ros/noetic/catkin_ws/devel/setup.bash
 ````
 - Exit the emacs editor Cx+Cc
 - re-source the .bashrc file in all your terminals:
@@ -79,9 +83,9 @@ sh birl-prereq.sh
 - We recommend to create a baxter workspace in which to place all baxter related code (rethink robotics code and our code). If you are starting from scratch do the following:
 ```
 $ cd
-$ mkdir -p ros/indigo/baxter_ws/src
-$ cd ros/indigo/baxter_ws
-$ source ~/ros/indigo/catkin_ws/devel/setup.bash (this is to overlay the workspace)
+$ mkdir -p ros/noetic/baxter_ws/src
+$ cd ros/noetic/baxter_ws
+$ source ~/ros/noetic/catkin_ws/devel/setup.bash (this is to overlay the workspace)
 $ catkin_make
 ```
 
@@ -107,7 +111,7 @@ touch CATKIN_IGNORE
 ```
 $ cd
 $ gedit .bashrc                                  # go to the last line of the file and type:
-source ~/ros/indigo/baxter_ws/devel/setup.bash
+source ~/ros/noetic/baxter_ws/devel/setup.bash
 ```
 - Close the file
 - In the same terminal, reload the .bashrc file by typing: 
@@ -117,7 +121,7 @@ source .bashrc
 
 You can also set a shortcut to your favorite ROS Workspace. A shortcut can be used by typing 'roscd'. This command will take you to the predefined workspace immediately. To set it up, we need to assign a path for the environment variable ROS_WORKSPACE in the .bashrc file:
 ````
-export ROS_WORKSPACE=~/ros/indigo/baxter_ws/src               # go to the last line of the file and place it there.
+export ROS_WORKSPACE=~/ros/noetic/baxter_ws/src               # go to the last line of the file and place it there.
 ````
 
 ## Install Baxter's General Code
@@ -140,7 +144,7 @@ Note: Do not start earlier as this is a slightly different setup: Step 3 Instruc
 
 ## Install the Baxter Simulator
 - Follow the instructions on the Baxter SDK page Simulator Installation Instructions" http://sdk.rethinkrobotics.com/wiki/Simulator_Installation
-- Note that instead of using the "~/ros_ws/src" as the location for the simulator, we will use "baxter_ws/src"
+- Use catkin_ws as the workspace
 - To run baxter in simulation, run the following [instructions](http://sdk.rethinkrobotics.com/wiki/Simulator_Installation#Simulation).  
 - Make sure that after you have cloned the code, you:
  1. do catkin_make (again) from the top of the workspace (and that you can make without any errors)
@@ -148,14 +152,13 @@ Note: Do not start earlier as this is a slightly different setup: Step 3 Instruc
 
 ## Downloading Gazebo Models
 - Before Gazebo can be visualized properly, we will also need to download some gazebo models form the net. 
-- We will use the wget tool to download them and place them in the standard .gazebo/models folder. 
+- We will use the wget tool to download them and place them in the folder of your choice, standard folder is .gazebo/models folder. 
 ```
 $ cd 
 $ cd .gazebo            # don't miss the dot, it indicates it's a hidden folder.
 $ ls                    # you should see a models folder, if not, create it.
 $ cd models
-$  wget -r http://models.gazebosim.org/            # downloads all the models automatically. 
-Due to the slow downloading speed, we also recommend you downloading from this website https://bitbucket.org/osrf/gazebo_models/downloads/  and put the downloaded file into `models`
+$  git clone https://github.com/osrf/gazebo_models.git            # downloads all the models automatically. 
 ```
 Now we need to update Gazebo's environment path variable to look into this new location. To do so you will set the new path in the .bashrc file. You can do so in the last line of the file
 ````
@@ -164,9 +167,8 @@ export GAZEBO_MODEL_PATH=[...]/models:$GAZEBO_MODEL_PATH  # append new path to e
 ````
 
 ## birlBaxter_* Repositories
-- For the birl_baxter repo, create a folder called birl_baxter inside the ~/ros/indigo/baxter_ws/src folder:
+- For the birl_baxter repo, create a folder called birl_baxter inside the ~/ros/noetic/catkin_ws/src folder:
 ```
-$ cd ~/ros/indigo/baxter_ws/src
 $ mkdir birl_baxter
 $ cd birl_baxter
 ```
@@ -180,7 +182,7 @@ $ wstool update # will call git pull on all relevant repo's.
 
 Now we need to remake this workspace:
 ````
-$ cd ~/ros/indigo/baxter_ws/
+$ cd ~/ros/noetic/catkin_ws/
 $ catkin_make
 ````
 
